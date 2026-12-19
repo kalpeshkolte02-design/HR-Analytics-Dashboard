@@ -32,19 +32,6 @@ The workbook (`HR_Analytics_Dashboard.xlsx`) has 11 sheets—7 visual pages with
 - **Turnover cost & flight risk (Decision Lab):** Using SHRM tiered replacement multipliers (0.5x to 2.0x annual salary by job level), historical exits represent an estimated **$12.05M** in replacement cost (**79.7%** regrettable attrition). On the active workforce, the rule-based flight-risk model flags **54 High-Risk employees** (**$4.88M** in immediate cost exposure; backtested at 59.1% exit rate vs 5.0% for Low Risk).
 - **Controlled pay equity:** Comparing employees strictly against peers in the same `JobRole` and `JobLevel`, overall gender compa-ratios are nearly balanced (Female **0.995** vs Male **1.004**), though **283 active employees** sit below a 0.85 compa-ratio.
 
-## Screenshots
-
-### Attrition Analysis
-
-
-### Retention Decision Lab
-
-
-### Workforce & Compensation Views
-| Workforce Analysis | Salary & Performance |
-| :---: | :---: |
-|  |  |
-
 ## Repository Structure
 
 ```text
